@@ -1,17 +1,19 @@
-<img src="./signal.svg" width="100%" alt="Mattia Palmucci — AI tools and cloud automation at Evolvi Digital" />
+[![Mattia Palmucci — Founder & AI Automation Specialist at Evolvi Digital](./evolvi-digital.svg)](https://evolvidigital.com)
 
-I build software at [**Evolvi Digital**](https://evolvidigital.com). Two of my side projects tackle the same problem from opposite directions. I built a Telegram bot to turn university lectures into PDFs, then a tool to turn PDFs back into lectures.
+I founded **[Evolvi Digital](https://evolvidigital.com)** to help small businesses spend less time copying data between tools. I build software that connects the systems they already use, from point-of-sale software to invoicing platforms.
 
 ### Selected work
 
-**[Study Video Tool ↗](https://github.com/palmuccimattia/study-video-tool)** · `TypeScript` `Remotion` `Kokoro`
-
-Turn lecture notes into a video with Italian narration, timed captions and animated diagrams. The voice can run entirely on your machine.
-
 **[API Service Integration ↗](https://github.com/palmuccimattia/api-service-integration-demo)** · `Python` `AWS Lambda` `Streamlit`
 
-Anonymized examples of how I pull sales data from APIs, parse XML invoices and build dashboards to track product costs.
+How much does a product cost to make? These anonymized examples show how I collect sales data, parse XML invoices and build dashboards to track costs.
+
+**[Study Video Tool ↗](https://github.com/palmuccimattia/study-video-tool)** · `TypeScript` `Remotion` `Kokoro`
+
+Turn PDF notes into video lessons with Italian narration, synchronized captions and animated diagrams. You can generate the voice locally.
 
 **[AudioLectureBot ↗](https://github.com/palmuccimattia/AudioLectureBot)** · `Whisper` `EC2` `n8n`
 
-A Telegram prototype that returned timestamped lecture transcripts. I documented the GPU costs, the architecture and why I stopped building it.
+I also tried the reverse. This Telegram bot turned lecture recordings into timestamped PDF transcripts. I wrote about the GPU costs and why I retired the prototype.
+
+[Website](https://evolvidigital.com) · [Evolvi Digital on LinkedIn](https://www.linkedin.com/company/evolvidigital)
