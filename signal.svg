@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+  <title id="title">Mattia Palmucci — AI tools and cloud automation at Evolvi Digital</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="55%" r="68%">
+      <stop stop-color="#182444"/><stop offset="1" stop-color="#090d17"/>
+    </radialGradient>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="600" y1="250" x2="1190" y2="65">
+      <stop stop-color="#56ffdc" stop-opacity="0"/><stop offset=".31" stop-color="#56ffdc"/>
+      <stop offset=".63" stop-color="#65baff"/><stop offset="1" stop-color="#c097ff"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#93aeff" opacity=".17"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
+    <style>
+      .signal { stroke: #e0ffff; stroke-width: 2; stroke-dasharray: 4 1200; stroke-dashoffset: -515; opacity: .85; }
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: flow 8s linear infinite; }
+        @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1204; } }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <rect x="576" width="624" height="320" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#spectrum)" stroke-width="1.55" stroke-linecap="round">
+    <path d="M360 380 C610 325 720 345 851 148 S1080 340 1280 -64" opacity="0.95"/>
+    <path class="signal" style="animation-delay:-0s" d="M360 380 C610 325 720 345 851 148 S1080 340 1280 -64"/>
+    <path d="M368 380 C614 319 723 332 855 158 S1085 327 1280 -58" opacity="0.94"/>
+    <path d="M376 380 C618 313 726 319 859 167 S1090 314 1280 -52" opacity="0.93"/>
+    <path d="M384 380 C622 307 729 306 863 177 S1095 301 1280 -46" opacity="0.90"/>
+    <path d="M392 380 C626 301 732 293 867 186 S1100 288 1280 -40" opacity="0.86"/>
+    <path d="M400 380 C630 295 735 280 871 195 S1105 275 1280 -34" opacity="0.81"/>
+    <path d="M408 380 C634 289 738 267 875 204 S1110 262 1280 -28" opacity="0.76"/>
+    <path d="M416 380 C638 283 741 254 879 212 S1115 249 1280 -22" opacity="0.70"/>
+    <path class="signal" style="animation-delay:-1.33s" d="M416 380 C638 283 741 254 879 212 S1115 249 1280 -22"/>
+    <path d="M424 380 C642 277 744 241 883 220 S1120 236 1280 -16" opacity="0.63"/>
+    <path d="M432 380 C646 271 747 228 887 228 S1125 223 1280 -10" opacity="0.57"/>
+    <path d="M440 380 C650 265 750 215 891 234 S1130 210 1280 -4" opacity="0.50"/>
+    <path d="M448 380 C654 259 753 202 895 240 S1135 197 1280 2" opacity="0.43"/>
+    <path d="M456 380 C658 253 756 189 899 246 S1140 184 1280 8" opacity="0.37"/>
+    <path d="M464 380 C662 247 759 176 903 251 S1145 171 1280 14" opacity="0.31"/>
+    <path d="M472 380 C666 241 762 163 907 255 S1150 158 1280 20" opacity="0.26"/>
+    <path class="signal" style="animation-delay:-2.66s" d="M472 380 C666 241 762 163 907 255 S1150 158 1280 20"/>
+    <path d="M480 380 C670 235 765 150 911 258 S1155 145 1280 26" opacity="0.22"/>
+    <path d="M488 380 C674 229 768 137 915 260 S1160 132 1280 32" opacity="0.19"/>
+    <path d="M496 380 C678 223 771 124 919 262 S1165 119 1280 38" opacity="0.16"/>
+    <path d="M504 380 C682 217 774 111 923 263 S1170 106 1280 44" opacity="0.15"/>
+    <path d="M512 380 C686 211 777 98 927 263 S1175 93 1280 50" opacity="0.15"/>
+    <path d="M520 380 C690 205 780 85 931 262 S1180 80 1280 56" opacity="0.16"/>
+    <path d="M528 380 C694 199 783 72 935 260 S1185 67 1280 62" opacity="0.19"/>
+    <path class="signal" style="animation-delay:-3.99s" d="M528 380 C694 199 783 72 935 260 S1185 67 1280 62"/>
+    <path d="M536 380 C698 193 786 59 939 258 S1190 54 1280 68" opacity="0.22"/>
+    <path d="M544 380 C702 187 789 46 943 255 S1195 41 1280 74" opacity="0.26"/>
+    <path d="M552 380 C706 181 792 33 947 251 S1200 28 1280 80" opacity="0.31"/>
+    <path d="M560 380 C710 175 795 20 951 246 S1205 15 1280 86" opacity="0.37"/>
+    <path d="M568 380 C714 169 798 7 955 241 S1210 2 1280 92" opacity="0.43"/>
+    <path d="M576 380 C718 163 801 -6 959 234 S1215 -11 1280 98" opacity="0.50"/>
+    <path d="M584 380 C722 157 804 -19 963 228 S1220 -24 1280 104" opacity="0.57"/>
+    <path class="signal" style="animation-delay:-5.32s" d="M584 380 C722 157 804 -19 963 228 S1220 -24 1280 104"/>
+    <path d="M592 380 C726 151 807 -32 967 220 S1225 -37 1280 110" opacity="0.63"/>
+    <path d="M600 380 C730 145 810 -45 971 213 S1230 -50 1280 116" opacity="0.70"/>
+    <path d="M608 380 C734 139 813 -58 975 204 S1235 -63 1280 122" opacity="0.76"/>
+    <path d="M616 380 C738 133 816 -71 979 196 S1240 -76 1280 128" opacity="0.81"/>
+    <path d="M624 380 C742 127 819 -84 983 186 S1245 -89 1280 134" opacity="0.86"/>
+    <path d="M632 380 C746 121 822 -97 987 177 S1250 -102 1280 140" opacity="0.90"/>
+    <path d="M640 380 C750 115 825 -110 991 168 S1255 -115 1280 146" opacity="0.93"/>
+    <path class="signal" style="animation-delay:-6.65s" d="M640 380 C750 115 825 -110 991 168 S1255 -115 1280 146"/>
+    <path d="M648 380 C754 109 828 -123 995 158 S1260 -128 1280 152" opacity="0.94"/>
+    <path d="M656 380 C758 103 831 -136 999 148 S1265 -141 1280 158" opacity="0.95"/>
+    </g>
+    <path d="M65 83V58l14 16 14-16v25m10 0V58h12a8 8 0 0 1 0 16h-5" fill="none" stroke="#76f9d5" stroke-width="5" stroke-linejoin="round"/>
+    <text x="149" y="78" font-family="Menlo,Consolas,monospace" font-size="20" letter-spacing="3" fill="#91f8e0">EVOLVI DIGITAL</text>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <text x="58" y="184" font-size="83" font-weight="700" letter-spacing="-4" fill="#f7faff">Mattia Palmucci</text>
+      <text x="64" y="248" font-size="33" fill="#b9c9e2">AI tools &amp; cloud automation</text>
+    </g>
+  </g>
+</svg>
